@@ -78,7 +78,6 @@ fn ingest(input: &Path, dest: &Path) -> io::Result<u64> {
     Ok(count)
 }
 
-// SplitMix64 finalizer; vary the key mix by recursion level.
 fn partition(key: i64, depth: usize, fanout: usize) -> usize {
     let mut x = (key as u64).wrapping_add((depth as u64 + 1).wrapping_mul(0x9e3779b97f4a7c15));
     x = (x ^ (x >> 30)).wrapping_mul(0xbf58476d1ce4e5b9);
