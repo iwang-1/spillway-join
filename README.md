@@ -1,5 +1,8 @@
 # Spillway Join
 
+[![CI](https://github.com/iwang-1/spillway-join/actions/workflows/verify.yml/badge.svg)](https://github.com/iwang-1/spillway-join/actions/workflows/verify.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 [![Rust](https://img.shields.io/badge/rust-stable-B7410E?logo=rust&logoColor=white)](https://www.rust-lang.org/) [![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)](Cargo.toml)
 
 A Rust external-memory inner equijoin for two TSV files. Each input row contains a signed 64-bit key and payload. The output contains one triple for **every** matching pair, including duplicates. You choose how many build-side rows the operator may hold in a block.
